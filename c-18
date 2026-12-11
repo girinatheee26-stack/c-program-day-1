@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int main() {
+    int total_sec, days, hours, minutes, seconds;
+    printf("Enter total seconds: ");
+    scanf("%d", &total_sec);
+
+    days = total_sec / 86400;             // 1 day = 86,400 seconds
+    hours = (total_sec % 86400) / 3600;
+    minutes = (total_sec % 3600) / 60;
+    seconds = total_sec % 60;
+
+    printf("Days = %d\nHours = %d\nMinutes = %d\nSeconds = %d\n", days, hours, minutes, seconds);
+    return 0;
+}
